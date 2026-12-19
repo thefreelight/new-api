@@ -11,9 +11,12 @@ services:
       - ./logs:/app/logs
     environment:
       - SQL_DSN=postgresql://${POSTGRES_USER:-newapi}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-newapi}
-      - REDIS_CONN_STRING=redis://:${REDIS_PASSWORD}@redis:6379/0
+      - REDIS_CONN_STRING=redis://:${REDIS_PASSWORD}@redis:6379/1
       - TZ=Asia/Shanghai
       - SESSION_SECRET=${SESSION_SECRET}
+      - SESSION_COOKIE_SECURE=true
+      - SESSION_COOKIE_TRUSTED_URL=https://api.navtoai.com
+      - SMTP_STARTTLS_ENABLE=true
       - FRONTEND_BASE_URL=${FRONTEND_BASE_URL}
       - TRUSTED_REDIRECT_DOMAINS=${TRUSTED_REDIRECT_DOMAINS:-api.navtoai.com}
       - ERROR_LOG_ENABLED=true
