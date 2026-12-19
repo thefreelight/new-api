@@ -8,3 +8,8 @@ docs
 .eslintcache
 .gocache
 /web/node_modules
+/web/dist
+!THIRD-PARTY-LICENSES.md
+
+/navtoai-web/node_modules
+/navtoai-web/dist

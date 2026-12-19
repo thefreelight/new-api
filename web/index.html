@@ -1,38 +1,41 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <link
-      rel="icon"
-      href="/favicon.svg?v=navtoai-n-20260710"
-      type="image/svg+xml"
-    />
-    <link rel="icon" href="/favicon.ico?v=navtoai-n-20260710" sizes="any" />
-    <link
-      rel="apple-touch-icon"
-      href="/navtoai-logo-192.png?v=navtoai-n-20260710"
-    />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google" content="notranslate" />
+
+    <!-- Primary Meta Tags -->
+    <title>New API</title>
+    <meta name="title" content="New API" />
     <meta
       name="description"
-      lang="zh"
-      content="NavtoAI 一站式大模型网关，统一管理已开通模型、额度、API Key 和调用日志。"
+      content="Unified AI API gateway and admin dashboard."
     />
-    <meta
-      name="description"
-      lang="en"
-      content="NavtoAI unified model gateway for model access, quota, API keys, and request logs."
-    />
-    <meta name="generator" content="navtoai" />
-    <title>NavtoAI API</title>
+
+    <meta name="theme-color" content="#fff" />
+    <!-- Resolve the theme before first paint so the page never flashes light
+         and one-shot detectors (e.g. Dark Reader) see the real theme.
+         Keep in sync with ThemeProvider and THEME_STORAGE_KEYS.mode. -->
+    <script>
+      ;(function () {
+        var theme = 'system'
+        try {
+          theme = localStorage.getItem('newapi:theme:v1:mode') || 'system'
+        } catch (e) {}
+        if (theme !== 'dark' && theme !== 'light') {
+          theme = window.matchMedia('(prefers-color-scheme: dark)').matches
+            ? 'dark'
+            : 'light'
+        }
+        document.documentElement.classList.add(theme)
+      })()
+    </script>
     <!--umami-->
     <!--Google Analytics-->
   </head>
 
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <script type="module" src="/src/index.jsx"></script>
+    <div id="root" translate="no" class="notranslate"></div>
   </body>
 </html>

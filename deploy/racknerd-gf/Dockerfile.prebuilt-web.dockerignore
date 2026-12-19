@@ -1,0 +1,8 @@
+.git
+.github
+**/node_modules
+navtoai-web
+.env*
+**/.env*
+*.db
+logs
